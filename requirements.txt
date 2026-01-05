@@ -1,0 +1,8 @@
+pynacl
+base58
+python-dotenv
+cryptography
+httpx
+tabulate
+solders
+solana

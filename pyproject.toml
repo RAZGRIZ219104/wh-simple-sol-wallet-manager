@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streasure"
+version = "0.1.0"
+description = "Solana wallet CLI tool"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pynacl",
+    "base58",
+    "python-dotenv",
+    "cryptography",
+    "httpx",
+    "tabulate",
+    "solders",
+    "solana",
+]
+
+[project.scripts]
+streasure = "streasure.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
