@@ -32,21 +32,21 @@ streasure
 ========================================
 ```
 
-| Option | Description |
-|--------|-------------|
-| 1 | Generate 10 new keys, encrypt with password, save to `.env.new` |
-| 2 | Check SOL & USDC balances for all 10 addresses |
-| 3 | Check balance for a specific address |
-| 4 | Transfer SOL or USDC from one address |
-| 5 | Decrypt keys to `.env.dec` (plain text export) |
+| Option | Description                                                     |
+| ------ | --------------------------------------------------------------- |
+| 1      | Generate 10 new keys, encrypt with password, save to `.env.new` |
+| 2      | Check SOL & USDC balances for all 10 addresses                  |
+| 3      | Check balance for a specific address                            |
+| 4      | Transfer SOL or USDC from one address                           |
+| 5      | Decrypt keys to `.env.dec` (plain text export)                  |
 
 ## Files
 
-| File | Description |
-|------|-------------|
-| `.env` | Active encrypted keys (used by CLI) |
+| File       | Description                                        |
+| ---------- | -------------------------------------------------- |
+| `.env`     | Active encrypted keys (used by CLI)                |
 | `.env.new` | Newly generated keys (rename to `.env` when ready) |
-| `.env.dec` | Decrypted keys in plain text (option 5) |
+| `.env.dec` | Decrypted keys in plain text (option 5)            |
 
 ## Project Structure
 
